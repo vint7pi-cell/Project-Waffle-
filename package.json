@@ -1,0 +1,20 @@
+{
+  "name": "project-waffle-",
+  "version": "1.0.0",
+  "description": "UwU",
+  "homepage": "https://github.com/vint7pi-cell/Project-Waffle-#readme",
+  "bugs": {
+    "url": "https://github.com/vint7pi-cell/Project-Waffle-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vint7pi-cell/Project-Waffle-.git"
+  },
+  "license": "MIT",
+  "author": "HHP AI Vintus",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  }
+}
