@@ -13,8 +13,9 @@
   "license": "MIT",
   "author": "HHP AI Vintus",
   "type": "module",
-  "main": "index.js",
+  "main": "index.ts",
   "scripts": {
-    "test": "test"
+    "test": "test",
+    "start": "node index.ts"
   }
 }
