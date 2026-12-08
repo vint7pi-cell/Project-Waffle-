@@ -85,7 +85,7 @@ export function casic(Max: number) {           //MAX - НАШ ФОРМАЛЬНЫ
     console.log(arr);
 
     for (let i=0; i<Max; i++){
-        for (let j=i+1; j<Max; j++){
+        for (let j = i+1; j < Max; j++){
             if (arr[i] === arr[j]){
                 count++    
             }
