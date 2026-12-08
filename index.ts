@@ -46,15 +46,19 @@
 
 
 
-import {exicute} from "./callback.ts"
-exicute()
+// import {exicute} from "./src/callback.ts"
+// exicute()
 
-const cb = (UwU: any)=>{
-    console.log(UwU+UwU+UwU+UwU+UwU+UwU)
-    return NaN
-}
+// const cb = (UwU: any)=>{
+//     console.log(UwU+UwU+UwU+UwU+UwU+UwU)
+//     return NaN
+// }
 
-import Dog  from "./callback.ts"
-const ogd = new Dog("Хороший мальчик", 1, 3, [1,2,2], cb)
-ogd.bark()
+// import Dog  from "./src/callback.ts"
+// const ogd = new Dog("Хороший мальчик", 1, 3, [1,2,2], cb)
+// ogd.bark()
+
+// import asichronos from "./src/assinchronos.ts"
+// asichronos()
+
 
