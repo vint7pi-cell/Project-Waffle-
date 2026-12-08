@@ -1,12 +1,21 @@
 // import {standart_MAX as max,casic} from './L1.ts'
 // import {executeL1 as exicuteL1} from './L1.ts'
 // exicuteL1() // Желательное поведение
+// import {standart_MAX as max,casic} from './L1.ts'
+// import {executeL1 as exicuteL1} from './L1.ts'
+// exicuteL1() // Желательное поведение
 
 
 // console.log("A")
 // casic(max)
 // console.log("B")
+// console.log("A")
+// casic(max)
+// console.log("B")
 
+// // Объект
+// import Dog,{Vector} from './object.ts'
+// console.log(Dog)
 // // Объект
 // import Dog,{Vector} from './object.ts'
 // console.log(Dog)
@@ -17,12 +26,18 @@
 
 // const {height} = dog // Деструкторизация объекта
 // // Прототипирование
+// const {height} = dog // Деструкторизация объекта
+// // Прототипирование
 
+// console.log(height)
 // console.log(height)
 
 // const Arr: Array<number> = [13, 67, 77, 76, 228]; // Деструкторизация массива
 // const [,,d] = Arr
+// const Arr: Array<number> = [13, 67, 77, 76, 228]; // Деструкторизация массива
+// const [,,d] = Arr
 
+// console.log(d)
 // console.log(d)
 
 // console.log(Dog.prototype)
